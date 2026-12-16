@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="Tag Finder">
+  <rect width="108" height="108" rx="26" fill="#093E3B"/>
+  <g transform="rotate(30 50 55)">
+    <path fill="#B3F0CB" fill-rule="evenodd" d="M36,42 C37,24 63,24 64,42 L69,63 A19,19 0,1 1,31 63 Z M50,36 A6,6 0,1 0,50.1 36 Z"/>
+    <circle cx="50" cy="65" r="9" fill="#093E3B"/>
+  </g>
+  <path stroke="#FFD98C" stroke-width="4" stroke-linecap="round" fill="none" d="M71,46 Q76,53 71,60 M78,40 Q87,53 78,66"/>
+</svg>

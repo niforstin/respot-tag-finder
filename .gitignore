@@ -1,0 +1,24 @@
+# Build output
+/build/
+*.apk
+*.idsig
+*.class
+__pycache__/
+
+# Signing material must never be committed
+*.p12
+*.jks
+*.keystore
+*.pem
+password
+
+# Captures can contain real Bluetooth addresses
+*.pcap
+*.pcapng
+*.log
+
+# Editors and systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

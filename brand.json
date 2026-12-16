@@ -1,0 +1,14 @@
+{
+  "app": "Tag Finder",
+  "version": "1.0.0",
+  "code": 10000,
+  "applicationId": "cc.phase4.tagfinder",
+  "accent": "#00685D",
+  "strong": "#093E3B",
+  "ink": "#102F32",
+  "muted": "#4C6667",
+  "pale": "#DDF3E8",
+  "pressed": "#00564F",
+  "faint": "#F0F6F4",
+  "deep": "#093E3B"
+}
